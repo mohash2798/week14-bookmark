@@ -1,0 +1,66 @@
+body {
+  background-color: #f7ecde;
+  font-family: "PT Sans Caption", sans-serif;
+}
+.input .coustm {
+  color: rgb(224, 59, 59) !important;
+}
+input:focus {
+  outline: none;
+  border-color: #d99c39;
+  box-shadow: 0 0 0 0.25rem #fadfb4;
+}
+.is-inValid {
+  border: 2px solid rgb(224, 59, 59) !important;
+}
+.is-Valid {
+  border: 2px solid rgb(1, 139, 19) !important;
+}
+body h1 {
+  font-family: cursive;
+  font-size: 50px;
+  color: #352e28;
+}
+h1::before {
+  content: "";
+  width: 30%;
+  background-color: #fec260;
+  height: 30%;
+  position: absolute;
+  left: 35%;
+  bottom: 0;
+  z-index: -1;
+  transition: 0.5s all;
+  margin: auto;
+}
+h1:hover::before {
+  height: 70%;
+}
+h3 {
+  font-size: 25px;
+  line-height: 30px;
+  background-image: linear-gradient(to right, #3ca55c, #b5ac49);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.mid {
+  border-top: dotted 2px black;
+  border-bottom: dotted 2px black;
+}
+.mid button {
+  color: white;
+  background-color: brown;
+}
+.mid button:hover {
+  background-color: rgb(189, 64, 64);
+  color: white;
+}
+#fixedBox {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+.fa-x {
+  cursor: pointer;
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./img/bookmark.png" />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Bookmark</title>
+  </head>
+  <body>
+    <div class="container mt-3">
+      <h1 class="text-center position-relative mb-5">Bookmarker</h1>
+      <div class="mid p-3 my-3">
+        <h3 class="text-center">
+          <i class="fa-solid fa-bookmark"></i>Bookmark your favorite sites
+          <i class="fa-solid fa-bookmark"></i>
+        </h3>
+        <div class="mb-4 input">
+          <label for="siteName" class="fw-bold">
+            <i class="fa-solid fa-book-bookmark"></i>
+            Site Name</label
+          >
+          <input
+            id="siteName"
+            type="text"
+            class="w-100 rounded-2 border-0 p-2 select-input position-relative"
+            placeholder="Bookmark Name"
+          />
+          <div class="alert alert-danger my-2 py-2 d-none">
+            Site must have 3 characters
+          </div>
+        </div>
+        <div class="mb-4 input">
+          <label for="SiteUrl" class="fw-bold">
+            <i class="fa-solid fa-link"></i>
+            Site URL</label
+          >
+          <input
+            id="SiteUrl"
+            type="text"
+            class="w-100 rounded-2 border-0 p-2 select-input"
+            placeholder="Website Url"
+          />
+          <div class="alert alert-danger my-2 py-2 d-none">
+            Site URL must be a valid one
+          </div>
+        </div>
+        <div class="text-center">
+          <button class="btn px-5" id="addBtn">Submit</button>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <table class="table text-center">
+        <thead>
+          <tr>
+            <th scope="col">Index</th>
+            <th scope="col">Website Name</th>
+            <th scope="col">Visit</th>
+            <th scope="col">Delete</th>
+          </tr>
+        </thead>
+        <tbody id="objBody"></tbody>
+      </table>
+    </div>
+    <!-- alert -->
+    <div
+      id="fixedBox"
+      class="d-none justify-content-center align-items-center p-4 rounded-2 shadow-lg"
+    >
+      <div class="alertMsg bg-light rounded-2 p-4">
+        <div class="d-flex justify-content-between align-items-center">
+          <ul class="circles d-flex list-unstyled">
+            <i class="fa-solid fa-circle text-danger"></i>
+            <i class="fa-solid fa-circle text-success"></i>
+            <i class="fa-solid fa-circle text-warning"></i>
+          </ul>
+          <div class="close-icon">
+            <i class="fa-solid fa-x"></i>
+          </div>
+        </div>
+        <h4 class="py-3 fw-400">
+          Site Name or Url is not valid, please follow the rule below:
+        </h4>
+        <p class="mb-0 fw-400">
+          <i class="fa-regular fa-circle-right text-danger"></i>
+          Site must have 3 characters
+        </p>
+        <p class="mb-0 fw-400">
+          <i class="fa-regular fa-circle-right text-danger"></i>
+          Site URL must be a valid one
+        </p>
+      </div>
+    </div>
+    <script src="js/bootstrap.bundle.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
